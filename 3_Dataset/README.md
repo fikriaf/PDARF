@@ -10,7 +10,7 @@ Data penelitian. Metadata dan manifest di-push ke git; citra dan arsip tersedia 
 | `split-domain-utama/` | Release (`split-domain-utama.zip`) | Split utama v6: train 6.300 / val 1.350 / test 1.350, domain D1–D3 |
 | `split-ablasi/random_split/` | Release (`split-ablasi.zip`) | Split ablasi random sampling |
 | `midrc-png-299x299/MIDRC_PNG_299x299.zip` | Release | Domain target D4, PNG 299×299 |
-| `covid19-radiography-dataset.zip` | Release | Dataset sumber D1–D3 (817 MB) |
+| `covid19-radiography-dataset.zip` | lokal | Dataset sumber D1–D3 — tidak didistribusikan; unduh dari Kaggle |
 
 ## Sumber
 
@@ -26,6 +26,15 @@ Pemetaan domain: **D1** Normal · **D2** Non-COVID Pneumonia (Lung Opacity + Vir
 1. Unduh DICOM MIDRC sesuai `metadata/MIDRC-RICORD-1C_download-manifest.csv`.
 2. Konversi ke PNG 299×299: `../4_Kode_Eksperimen/pipeline/convert_dicom.py`.
 3. Split domain dan pengukuran shift: `01_data_split.py`, `02_quantify_shift.py`.
+
+## Lisensi
+
+| Dataset | Lisensi |
+|---|---|
+| MIDRC-RICORD-1C | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) — non-komersial, atribusi + DOI wajib |
+| COVID-19 Radiography Database | Data files © Original Authors — ikuti ketentuan penulis asli |
+
+Lisensi dataset tidak berubah oleh lisensi repositori. Atribusi lengkap: `../LICENSE.md`.
 
 ## Catatan
 

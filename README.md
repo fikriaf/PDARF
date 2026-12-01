@@ -48,13 +48,14 @@ Citra, arsip dataset, dan bobot model tidak masuk riwayat git (batas 100 MB/berk
 | `resnet50_kmeans.pth` · `resnet50_random.pth` | 188 MB | Bobot ablasi sampling |
 | `split-domain-utama.zip` | 314 MB | Split utama: train 6.300 / val 1.350 / test 1.350 |
 | `split-ablasi.zip` | 313 MB | Split ablasi random sampling |
-| `covid19-radiography-dataset.zip` | 780 MB | Dataset sumber D1–D3 |
-| `MIDRC_PNG_299x299.zip` | 15 MB | Domain target D4, PNG 299×299 |
+| `MIDRC_PNG_299x299.zip` | 15 MB | Domain target D4, PNG 299×299 (CC BY-NC 4.0) |
 
 ```bash
 gh release download v1.0.0 --pattern '*.pth' --dir 6_Model
 gh release download v1.0.0 --pattern '*.zip' --dir 3_Dataset
 ```
+
+Dataset sumber D1–D3 tidak didistribusikan di sini (lisensi penulis asli). Unduh dari [Kaggle](https://www.kaggle.com/datasets/tawsifurrahman/covid19-radiography-database).
 
 ## Hasil Utama
 
@@ -93,4 +94,10 @@ Pasangan D3 ↔ D4 memiliki FRD terbesar (0,0349) tetapi MMD terkecil (0,0210).
 
 ## Lisensi
 
-Kode: MIT (`LICENSE`). Naskah, figur, data: © 2026 Fikri Armia Fahmi — CC BY 4.0.
+| Komponen | Lisensi |
+|---|---|
+| Kode (`4_Kode_Eksperimen/`) | MIT |
+| Artikel, figur, draf naskah | CC BY-NC-SA 4.0 (sama dengan J-IbM) |
+| Dataset | Lisensi asal: MIDRC CC BY-NC 4.0; COVID-19 Radiography Database © penulis asli |
+
+Rincian dan atribusi wajib: [`LICENSE.md`](LICENSE.md).
