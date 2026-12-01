@@ -14,14 +14,12 @@ Data penelitian. Metadata dan manifest di-push ke git; citra dan arsip tersedia 
 
 ## Sumber
 
-**COVID-19 Radiography Database** — domain D1–D3.
-Chowdhury et al. (2020), IEEE Access 8:132665–132676; Rahman et al. (2020), arXiv:2012.02238.
-Kelas asli: COVID-19 (3.616), Normal (10.192), Lung Opacity (6.012), Viral Pneumonia (1.345).
-Pemetaan: D1 Normal · D2 Non-COVID Pneumonia (Lung Opacity + Viral Pneumonia) · D3 COVID-19.
+| Dataset | Rujukan | Isi |
+|---|---|---|
+| COVID-19 Radiography Database | Chowdhury et al. (2020), IEEE Access 8:132665–132676; Rahman et al. (2020), arXiv:2012.02238 | COVID-19 3.616 · Normal 10.192 · Lung Opacity 6.012 · Viral Pneumonia 1.345 |
+| MIDRC-RICORD-1C | DOI [10.7937/91ah-v663](https://doi.org/10.7937/91ah-v663) | 361 subjek, CR/DX, seluruhnya COVID-19 positif (*single-class*) |
 
-**MIDRC-RICORD-1C** — domain target D4.
-DOI [10.7937/91ah-v663](https://doi.org/10.7937/91ah-v663) · <https://www.cancerimagingarchive.net/collection/midrc-ricord-1c/>
-361 subjek, modalitas CR/DX, seluruhnya COVID-19 positif (*single-class*).
+Pemetaan domain: **D1** Normal · **D2** Non-COVID Pneumonia (Lung Opacity + Viral Pneumonia) · **D3** COVID-19 · **D4** MIDRC.
 
 ## Praproses
 

@@ -2,10 +2,13 @@
 
 **Evaluation of Clinical AI Reliability in Pneumonia Detection Across Radiological Severity Spectrum and Data Distribution Shift Conditions**
 
-Fikri Armia Fahmi (2023071018) · Pembimbing: Dr. Ida Nurhaida, S.T., M.T.
-Program Studi Informatika, Fakultas Teknologi dan Desain, Universitas Pembangunan Jaya
-
-Luaran: **Jurnal IPTEK bagi Masyarakat (J-IbM)** Vol. 6 No. 2, 2026 — LoA No. 2058/J-IbM.AIRA/YABS/XI/2026, 16 November 2026.
+| | |
+|---|---|
+| Penulis | Fikri Armia Fahmi (2023071018) |
+| Pembimbing | Dr. Ida Nurhaida, S.T., M.T. |
+| Program Studi | Informatika, Fakultas Teknologi dan Desain, Universitas Pembangunan Jaya |
+| Luaran | Jurnal IPTEK bagi Masyarakat (J-IbM), Vol. 6 No. 2, 2026 |
+| LoA | No. 2058/J-IbM.AIRA/YABS/XI/2026 — 16 November 2026 |
 
 ## Ringkasan
 

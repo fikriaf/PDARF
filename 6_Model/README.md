@@ -18,8 +18,10 @@ gh release download v1.0.0 --pattern '*.pth' --dir 6_Model
 
 Checkpoint = epoch dengan validasi terbaik. Protokol v6: early stopping pada validation loss (patience 7; ResNet-50 berhenti di epoch 18), lr 5e-5, weight decay 1e-5, 5 epoch warmup, gradient clipping 1.0, input 299×299, 4 kelas.
 
-Arsitektur dan hyperparameter: `../4_Kode_Eksperimen/notebook/PDARF_v6_utama.ipynb`.
-Reproduksi: `../4_Kode_Eksperimen/pipeline/03_train_models.py`.
+| Kebutuhan | Berkas |
+|---|---|
+| Arsitektur dan hyperparameter | `../4_Kode_Eksperimen/notebook/PDARF_v6_utama.ipynb` |
+| Reproduksi pelatihan | `../4_Kode_Eksperimen/pipeline/03_train_models.py` |
 
 ```python
 import torch, torchvision
