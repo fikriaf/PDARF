@@ -1,6 +1,10 @@
 # 6_Model
 
-Bobot model terlatih. Berkas `.pth` **tidak** di-push ke GitHub (batas 100 MB/berkas) — tersimpan lokal di folder ini.
+Bobot model terlatih. Berkas `.pth` tidak masuk riwayat git (batas 100 MB/berkas) — tersedia di [Releases v1.0.0](https://github.com/fikriaf/Penelitian-Karya-Akhir-Fikri/releases/tag/v1.0.0).
+
+```bash
+gh release download v1.0.0 --pattern '*.pth' --dir 6_Model
+```
 
 | Berkas | Ukuran | Keterangan |
 |---|---|---|

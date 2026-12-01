@@ -1,16 +1,16 @@
 # 3_Dataset
 
-Data penelitian. Yang di-push ke GitHub hanya metadata dan manifest; citra dan arsip tetap lokal (`.gitignore`).
+Data penelitian. Metadata dan manifest di-push ke git; citra dan arsip tersedia di [Releases v1.0.0](https://github.com/fikriaf/Penelitian-Karya-Akhir-Fikri/releases/tag/v1.0.0).
 
 | Path | Status | Isi |
 |---|---|---|
 | `metadata/COVID19_Radiography_metadata/` | di-push | Metadata per kelas + README asli dataset |
 | `metadata/MIDRC-RICORD-1c-manifest-Jan-2021-nbia-digest.xlsx` | di-push | Manifest koleksi MIDRC (NBIA digest) |
 | `metadata/MIDRC-RICORD-1C_download-manifest.csv` | di-push | Manifest unduhan per studi/seri DICOM (1.241 studi) |
-| `split-domain-utama/` | lokal | Split utama v6: train 6.300 / val 1.350 / test 1.350, domain D1–D3 |
-| `split-ablasi/random_split/` | lokal | Split ablasi random sampling |
-| `midrc-png-299x299/MIDRC_PNG_299x299.zip` | lokal | Domain target D4, PNG 299×299 |
-| `covid19-radiography-dataset.zip` | lokal | Dataset sumber D1–D3 (817 MB) |
+| `split-domain-utama/` | Release (`split-domain-utama.zip`) | Split utama v6: train 6.300 / val 1.350 / test 1.350, domain D1–D3 |
+| `split-ablasi/random_split/` | Release (`split-ablasi.zip`) | Split ablasi random sampling |
+| `midrc-png-299x299/MIDRC_PNG_299x299.zip` | Release | Domain target D4, PNG 299×299 |
+| `covid19-radiography-dataset.zip` | Release | Dataset sumber D1–D3 (817 MB) |
 
 ## Sumber
 

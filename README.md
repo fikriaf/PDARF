@@ -33,6 +33,26 @@ Susunan mengikuti alur penelitian: naskah → tinjauan pustaka → data → kode
 | `6_Model/` | 5 bobot model utama (`.pth`) + 2 bobot ablasi |
 | `7_Verifikasi_Hasil/` | `AUDIT_FACTS.md`, logit kalibrasi per model, DeLong terkoreksi 10 pasangan, metrik klaster, log hitung ulang |
 
+## Data dan Model
+
+Citra, arsip dataset, dan bobot model tidak masuk riwayat git (batas 100 MB/berkas). Semuanya tersedia di halaman **Releases**:
+
+**[Unduh data dan model →](https://github.com/fikriaf/Penelitian-Karya-Akhir-Fikri/releases/tag/v1.0.0)**
+
+| Aset | Ukuran | Isi |
+|---|---|---|
+| `resnet50_best.pth` · `densenet121_best.pth` · `efficientnet_b3_best.pth` · `vgg16_best.pth` · `vit_b_16_best.pth` | 1,0 GB | Bobot model utama (v6) |
+| `resnet50_kmeans.pth` · `resnet50_random.pth` | 188 MB | Bobot ablasi sampling |
+| `split-domain-utama.zip` | 314 MB | Split utama: train 6.300 / val 1.350 / test 1.350 |
+| `split-ablasi.zip` | 313 MB | Split ablasi random sampling |
+| `covid19-radiography-dataset.zip` | 780 MB | Dataset sumber D1–D3 |
+| `MIDRC_PNG_299x299.zip` | 15 MB | Domain target D4, PNG 299×299 |
+
+```bash
+gh release download v1.0.0 --pattern '*.pth' --dir 6_Model
+gh release download v1.0.0 --pattern '*.zip' --dir 3_Dataset
+```
+
 ## Hasil Utama
 
 Domain sumber (test set seimbang, 1.350 citra) dan deteksi COVID pada domain target D4 (*n* = 360):
