@@ -1,0 +1,11 @@
+model,domain,Kappa
+resnet50,Source D1-D3,0.9333
+resnet50,Target MIDRC D4,
+densenet121,Source D1-D3,0.9078
+densenet121,Target MIDRC D4,
+efficientnet_b3,Source D1-D3,0.9433
+efficientnet_b3,Target MIDRC D4,
+vgg16,Source D1-D3,0.9256
+vgg16,Target MIDRC D4,
+vit_b_16,Source D1-D3,0.8856
+vit_b_16,Target MIDRC D4,

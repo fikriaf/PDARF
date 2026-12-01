@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Evaluation of Clinical AI Reliability in Pneumonia Detection Across Radiological Severity Spectrum and Data Distribution Shift Conditions"
+abstract: >-
+  The Post-COVID Distribution-Aware Reliability Framework (PDARF) evaluates the
+  reliability of pneumonia detection models on chest X-ray images under
+  radiological severity variation and cross-institutional data distribution
+  shift. ResNet-50, DenseNet-121, EfficientNet-B3, VGG-16, and ViT-B/16 were
+  evaluated across three source domains and one external target domain, with
+  distribution shift quantified by Frechet Radiomic Distance, KL divergence, and
+  maximum mean discrepancy, alongside calibration, sampling ablation, proxy
+  severity, and explainability analyses.
+authors:
+  - family-names: Fahmi
+    given-names: Fikri Armia
+    affiliation: "Informatics Study Program, Faculty of Technology and Design, Universitas Pembangunan Jaya"
+    email: fikri.armiafahmi@student.upj.ac.id
+  - family-names: Nurhaida
+    given-names: Ida
+    affiliation: "Informatics Study Program, Faculty of Technology and Design, Universitas Pembangunan Jaya"
+    email: ida.nurhaida@upj.ac.id
+type: software
+license: MIT
+date-released: 2026-12-01
+keywords:
+  - chest radiography
+  - clinical artificial intelligence
+  - distribution shift
+  - model reliability
+  - pneumonia detection
+  - explainable AI

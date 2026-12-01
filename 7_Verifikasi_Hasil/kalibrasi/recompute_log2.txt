@@ -1,0 +1,37 @@
+val  class_to_idx: {'D1_Normal': 0, 'D2_Non_COVID_Pneumonia': 1, 'D3_COVID_19': 2} 1350
+test class_to_idx: {'D1_Normal': 0, 'D2_Non_COVID_Pneumonia': 1, 'D3_COVID_19': 2} 1350
+
+=== vgg16 ===
+    val: 320/1350  (56s)
+    val: 640/1350  (80s)
+    val: 960/1350  (106s)
+    val: 1280/1350  (130s)
+    val: 1350/1350  (137s)
+    test: 320/1350  (54s)
+    test: 640/1350  (78s)
+    test: 960/1350  (103s)
+    test: 1280/1350  (126s)
+    test: 1350/1350  (132s)
+  vgg16: acc=0.9504 ECE_raw=0.0586 T*=0.60 ECE_cal=0.0120  [272s]
+
+=== vit_b_16 ===
+    val: 320/1350  (60s)
+    val: 640/1350  (91s)
+    val: 960/1350  (123s)
+    val: 1280/1350  (154s)
+    val: 1350/1350  (161s)
+    test: 320/1350  (60s)
+    test: 640/1350  (91s)
+    test: 960/1350  (122s)
+    test: 1280/1350  (154s)
+    test: 1350/1350  (160s)
+  vit_b_16: acc=0.9237 ECE_raw=0.0845 T*=0.50 ECE_cal=0.0229  [324s]
+
+[COMPARISON recomputed vs official]
+          model  T_star_new  T_star_off     dT  ECE_raw_new  ECE_raw_off  dECE_raw  ECE_cal_new  ECE_cal_off  dECE_cal  test_acc
+       resnet50      0.7000      0.7000 0.0000       0.0410       0.0410    0.0000       0.0140       0.0140    0.0000    0.9556
+    densenet121      0.5000      0.5000 0.0000       0.0790       0.0790    0.0000       0.0076       0.0076   -0.0000    0.9385
+efficientnet_b3      0.6000      0.6000 0.0000       0.0559       0.0559   -0.0000       0.0136       0.0136   -0.0000    0.9622
+          vgg16      0.6000      0.6000 0.0000       0.0586       0.0586    0.0000       0.0120       0.0120   -0.0000    0.9504
+       vit_b_16      0.5000      0.5000 0.0000       0.0845       0.0845    0.0000       0.0229       0.0229    0.0000    0.9237
+EXIT 0

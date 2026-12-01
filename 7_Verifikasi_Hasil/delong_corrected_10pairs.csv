@@ -1,0 +1,11 @@
+model_1,model_2,p_raw,p_bonferroni_10,p_holm,sig_raw_0.05,sig_bonferroni_0.05,sig_holm_0.05
+ResNet-50,ViT-B/16,0.003489,0.034894,0.034894,True,True,True
+DenseNet-121,ViT-B/16,0.026717,0.267174,0.240456,True,False,False
+ResNet-50,VGG-16,0.041691,0.416911,0.333528,True,False,False
+ResNet-50,EfficientNet-B3,0.107358,1.000000,0.751504,False,False,False
+ResNet-50,DenseNet-121,0.190503,1.000000,1.000000,False,False,False
+DenseNet-121,VGG-16,0.269220,1.000000,1.000000,False,False,False
+DenseNet-121,EfficientNet-B3,0.306852,1.000000,1.000000,False,False,False
+VGG-16,ViT-B/16,0.422870,1.000000,1.000000,False,False,False
+EfficientNet-B3,ViT-B/16,0.702677,1.000000,1.000000,False,False,False
+EfficientNet-B3,VGG-16,0.795170,1.000000,1.000000,False,False,False

@@ -1,0 +1,4 @@
+Scenario,Source_F1,Source_F1_CI_low,Source_F1_CI_high,D4_F1,Domain_Drop
+A: Random Sampling,0.8892,0.8733,0.9054,0.8554,0.0338
+B: Stratified Random,0.9076,0.8928,0.9224,0.8447,0.0629
+C: K-Means Radiomic (Proposed),0.9555,0.9438,0.9659,0.8554,0.1001

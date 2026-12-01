@@ -1,0 +1,149 @@
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find cuobjdump.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find nvdisasm.exe
+  warnings.warn(f"Failed to find {binary}")
+val  class_to_idx: {'D1_Normal': 0, 'D2_Non_COVID_Pneumonia': 1, 'D3_COVID_19': 2} 1350
+test class_to_idx: {'D1_Normal': 0, 'D2_Non_COVID_Pneumonia': 1, 'D3_COVID_19': 2} 1350
+
+=== resnet50 ===
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find cuobjdump.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find nvdisasm.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find cuobjdump.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find nvdisasm.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find cuobjdump.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find nvdisasm.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find cuobjdump.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find nvdisasm.exe
+  warnings.warn(f"Failed to find {binary}")
+    val: 320/1350  (60s)
+    val: 640/1350  (83s)
+    val: 960/1350  (101s)
+    val: 1280/1350  (119s)
+    val: 1350/1350  (123s)
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find cuobjdump.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find nvdisasm.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find cuobjdump.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find nvdisasm.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find cuobjdump.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find nvdisasm.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find cuobjdump.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find nvdisasm.exe
+  warnings.warn(f"Failed to find {binary}")
+    test: 320/1350  (55s)
+    test: 640/1350  (71s)
+    test: 960/1350  (86s)
+    test: 1280/1350  (104s)
+    test: 1350/1350  (108s)
+  resnet50: acc=0.9556 ECE_raw=0.0410 T*=0.70 ECE_cal=0.0140  [233s]
+D:\UPJ\SEM 7\Tugas Akhir\output_v7_extension (utama 2)\recomputed\figs\recompute_calibration.py:133: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  df = pd.concat([df, pd.DataFrame([{"model": m_name, "T_star": t_star, "ECE_raw": ece_raw, "ECE_cal": ece_cal, "test_acc": acc}])], ignore_index=True)
+
+=== densenet121 ===
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find cuobjdump.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find nvdisasm.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find cuobjdump.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find nvdisasm.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find cuobjdump.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find nvdisasm.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find cuobjdump.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find nvdisasm.exe
+  warnings.warn(f"Failed to find {binary}")
+    val: 320/1350  (53s)
+    val: 640/1350  (67s)
+    val: 960/1350  (82s)
+    val: 1280/1350  (96s)
+    val: 1350/1350  (99s)
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find cuobjdump.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find nvdisasm.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find cuobjdump.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find nvdisasm.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find cuobjdump.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find nvdisasm.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find cuobjdump.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find nvdisasm.exe
+  warnings.warn(f"Failed to find {binary}")
+    test: 320/1350  (53s)
+    test: 640/1350  (68s)
+    test: 960/1350  (82s)
+    test: 1280/1350  (96s)
+    test: 1350/1350  (99s)
+  densenet121: acc=0.9385 ECE_raw=0.0790 T*=0.50 ECE_cal=0.0076  [201s]
+
+=== efficientnet_b3 ===
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find cuobjdump.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find nvdisasm.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find cuobjdump.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find nvdisasm.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find cuobjdump.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find nvdisasm.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find cuobjdump.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find nvdisasm.exe
+  warnings.warn(f"Failed to find {binary}")
+    val: 320/1350  (52s)
+    val: 640/1350  (62s)
+    val: 960/1350  (72s)
+    val: 1280/1350  (82s)
+    val: 1350/1350  (84s)
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find cuobjdump.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find nvdisasm.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find cuobjdump.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find nvdisasm.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find cuobjdump.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find nvdisasm.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find cuobjdump.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find nvdisasm.exe
+  warnings.warn(f"Failed to find {binary}")
+    test: 320/1350  (47s)
+    test: 640/1350  (56s)
+    test: 960/1350  (66s)
+    test: 1280/1350  (76s)
+    test: 1350/1350  (77s)
+  efficientnet_b3: acc=0.9622 ECE_raw=0.0559 T*=0.60 ECE_cal=0.0136  [164s]
+
+=== vgg16 ===
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find cuobjdump.exe
+  warnings.warn(f"Failed to find {binary}")
+C:\Users\HYPE AMD\AppData\Local\Programs\Python\Python310\lib\site-packages\triton\knobs.py:212: UserWarning: Failed to find nvdisasm.exe
+  warnings.warn(f"Failed to find {binary}")

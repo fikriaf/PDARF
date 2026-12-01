@@ -1,0 +1,35 @@
+[1/5] D3 radiomic features
+  D3 n=450  features=(450, 21)
+[2/5] ResNet-50 inference on D3
+  inference 32/450
+  inference 64/450
+  inference 96/450
+  inference 128/450
+  inference 160/450
+  inference 192/450
+  inference 224/450
+  inference 256/450
+  inference 288/450
+  inference 320/450
+  inference 352/450
+  inference 384/450
+  inference 416/450
+  inference 448/450
+  inference 450/450
+[3/5] K-Means K=3 severity sub-clustering
+     cluster   n  mean_entropy  mean_homogeneity  mean_intensity  std_intensity  model_confidence  conf_std  covid_accuracy
+       Acute 162        3.6040            0.9962          0.6154         0.2586            0.9709    0.0796          0.9938
+Transitional 189        3.3436            0.9973          0.5678         0.1902            0.9720    0.0674          0.9947
+    Residual  99        3.1761            0.9973          0.3854         0.1795            0.9501    0.1011          0.9596
+  Kruskal-Wallis H=17.2283 p=0.0001815
+  Acute vs Transitional        p=0.1905 d=-0.016
+  Acute vs Residual            p=0.0001204 d=0.229
+  Transitional vs Residual     p=0.0006976 d=0.256
+[4/5] Texture progression (all D3)
+  Spearman (n=450) rho=0.0143 p=0.7628 | (n=200) rho=0.0198 p=0.7812
+  low vs high entropy: MW p=0.6861, d=0.013
+[5/5] Distributional boundary analysis
+  threshold=3.2397  boundary n=113 conf=0.9722±0.0699 | core n=337 conf=0.9650±0.0840
+  MW one-sided p=0.5519  two-sided p=0.8969  Cohen's d=0.0930
+
+[DONE] saved to D:\UPJ\SEM 7\Tugas Akhir\output_v7_extension (utama 2)\recomputed

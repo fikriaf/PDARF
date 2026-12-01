@@ -1,0 +1,32 @@
+# OS / Office
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.ruff_cache/
+.venv/
+venv/
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.toc
+*.bak
+*.bak_*
+
+# Artefak besar — tersimpan lokal, tidak di-push ke GitHub (batas 100 MB/berkas)
+3_Dataset/*.zip
+3_Dataset/midrc-png-299x299/*.zip
+3_Dataset/split-domain-utama/
+3_Dataset/split-ablasi/
+6_Model/*.pth
+6_Model/ablasi/

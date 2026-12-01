@@ -1,0 +1,4 @@
+Severity Cluster,N Samples,Mean Entropy,Mean Homogeneity,Model Confidence,COVID Accuracy
+Akut (Entropy Tinggi),161,3.6022,0.9962,0.9707,0.9938
+Transisional,190,3.3465,0.9973,0.9721,0.9947
+Residual (Entropy Rendah),99,3.1761,0.9973,0.9501,0.9596

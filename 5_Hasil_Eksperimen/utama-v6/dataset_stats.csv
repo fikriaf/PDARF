@@ -1,0 +1,4 @@
+Domain,Total,Train,Val,Test
+D1_Normal,3000,2100,450,450
+D2_Non_COVID_Pneumonia,3000,2100,450,450
+D3_COVID_19,3000,2100,450,450

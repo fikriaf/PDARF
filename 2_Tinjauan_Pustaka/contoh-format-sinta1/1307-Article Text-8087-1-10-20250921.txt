@@ -1,0 +1,743 @@
+J URNAL I NFOTEL
+VOL . 17, N O . 3, AUGUST 2025, PP. 490–503.
+
+DOI :10.20895/ INFOTEL . V 17 I 3.1307
+
+R ESEARCH A RTICLE
+
+Data-Driven Product Segmentation for
+Shallot Commodities using PCA and
+K-Means Clustering Approach
+Famila Dwi Winati1,* , Miftahol Arifin2 , Muhammad Iqbal Faturohman3 ,
+and Enci Mulyani4
+1,3,4
+2
+
+Industrial Engineering Department,Telkom University, Purwokerto 53147, Indonesia
+Logistics Engineering Department ,Telkom University, Purwokerto 53147, Indonesia
+*Corresponding email: familaw@telkomuniversity.ac.id
+
+Received: January 16, 2025; Revised: August 11, 2025; Accepted: August 21, 2025.
+
+Abstract: The shallot industry plays a strategic role in the Indonesian economy, especially
+in the Brebes Regency as the largest production center. However, challenges in the form of
+price fluctuations and low value-added products still burden farmers. Previous research
+tends to focus on individual products without considering a holistic product clustering
+strategy. This study aims to address the gap by applying the K-Means clustering method
+combined with Principal Component Analysis (PCA) to identify patterns in shallot and
+processed product sales data. The research data includes sales of 308 products from 20222024. The variables analyzed include product type, size, number of sold, and turnover.
+The results of the analysis formed three main groups, which are group 0 (small products
+with low performance), group 1 (large products with superior performance) and group 2
+(medium products with stable performance). The findings indicate the importance of more
+targeted marketing strategies and product diversification. The implications of this study
+include optimizing superior products, revitalizing low-performing products, and developing stable products to expand the market. A customized e-Commerce-based strategy per
+cluster can improve the financial performance of the organization and the welfare of shallot
+farmers in a sustainable manner.
+Keywords: financial performance, K-Means clustering, marketing strategy, principal component analysis, shallot industry
+
+© Jurnal Infotel
+
+ISSN: 2085-3688; e-ISSN: 2460-0997
+
+DATA -D RIVEN P RODUCT S EGMENTATION FOR S HALLOT C OMMODITIES USING · · ·
+
+1
+
+491
+
+Introduction
+
+The shallot industry has a strategic role in the national economy, especially in the
+agribusiness sector. As one of the main horticultural commodities in Indonesia, shallots
+not only contribute to the satisfaction of domestic needs, but also have the potential to
+become one of the leading export products. However, this industry still faces various challenges that hinder the optimization of economic value [1], one of which is the low added
+value generated from processed shallot products. Most shallots produced in Indonesia are
+still marketed in raw form, which is vulnerable to market price fluctuations. This has a
+direct impact on the stability of farmers’ income and the financial performance of related
+industries. Thus, the development of processed shallot products is an urgent strategy to
+improve the competitiveness and economic sustainability of the sector.
+One of the regions in Indonesia with a growing shallot commodity is the Brebes Regency, Central Java. Based on data from the Central Bureau of Statistics (BPS-Statistics
+Indonesia), the Brebes Regency was ranked the first largest shallot production in Indonesia
+in 2023 with a total production of 2.89 million quintals [2]. This makes the Brebes Regency
+a major center for shallots. However, the high production of shallots in Brebes Regency
+often results in high inventories and low sales prices during the harvest season. One of
+the biggest challenges is price fluctuations, which are often detrimental to small farmers,
+especially during the peak harvest season [3]. The dependence on the sale of fresh shallots
+without product diversification makes farmers’ income very vulnerable to market dynamics [4]. Seeing this opportunity for product diversification, PT Sinergi Brebes Indonesia
+(SBI), as an organization owned by local farmers, produces a variety of processed shallot
+products that can then become the flagship products of shallot farmers, in addition to fresh
+shallots themselves.
+Specifically, the conditions experienced by PT SBI as the manager of shallot commodities in the Brebes Regency are the difficulty of determining superior products and the suitability of the channel for marketing the products produced. The impact of this condition
+is that the revenue and profit generated are not maximized because they do not reach the
+right market. One way to achieve competitive advantage is to focus on offering products
+or services that have the best quality, both in terms of features, services, and other quality
+aspects [5]. Therefore, special strategies are needed to improve company performance by
+optimizing the diversification of processed shallot products.
+Previous research has extensively discussed the potential of processing shallots into
+value-added products such as fried shallots, shallot paste, and shallot flour. These studies show that processed products can provide significant financial benefits to farmers and
+industry players. For example, research by [6] shows that product diversification has a positive impact on the financial performance of family farms. A study by [7] also shows that
+the diversification of processes and products results in higher incomes and better working
+conditions. These studies show that diversification has a positive impact on revenue and
+profit. However, these studies tend to focus on individual products without looking at
+more strategic grouping patterns in processed product development. In addition, analysis
+of the supply chain and distribution of processed shallot products is often done separately,
+without a holistic approach that considers the links between products in a particular region.
+Clustering approaches have been widely used in various sectors to improve efficiency
+and financial performance, such as in the food and beverage industries [8], textile industries [9], and logistics industries [10]. Clustering allows the identification of product groups
+J URNAL I NFOTEL , VOL . 17, N O . 3, AUGUST 2025, PP. 490–503.
+
+492
+
+W INANTI F.D. et al.
+
+or regions that have similar characteristics for joint strategy development, thereby improving production, distribution, and marketing efficiency. However, the application of this approach to the shallot industry, especially in processed products, is still very limited. Most
+studies only use analytical approaches to determine the financial viability of individual
+products without integrating clustering elements as a value-added strategy.
+In some early studies, awareness of the importance of clustering approaches for the
+shallot industry has emerged. Clustering refers to the grouping of products, businesses,
+or production areas that have similar characteristics to optimize production, distribution,
+and marketing efficiency [11, 12]. This approach has proven effective in various industries,
+such as in a study [13] that showed that the application of clustering in the agricultural industry can reduce logistics costs, improve market access, and maximize profits for farmers.
+However, the application of this method to the development of processed shallot products
+is still under-researched, thus opening up a great opportunity for more in-depth academic
+and practical contributions.
+In this context, research on the clustering of processed shallot products is very relevant
+and has significant benefits. This approach not only fills the literature gap but also makes
+a practical contribution to the development of the shallot industry. Using the clustering
+method, this research can identify product groups that have synergistic potential in production and marketing, such as fried shallots, shallot paste and shallot flour. This integration is expected to increase cost efficiency, expand market access, and ultimately improve
+the financial performance of industry players.
+This research is based on the assumption that the success of the shallot industry depends not only on production efficiency, but also on the ability to meet diverse market
+demands with value-added products. Thus, this research places itself in a niche that has
+not been widely explored, namely the application of clustering to improve financial performance through diversification and integration of processed shallot products, especially in
+the shallot commodity of Brebes Regency, Central Java.
+The success of this research is expected to provide direct benefits to stakeholders, including farmers, industry players, and policy makers. For farmers, the clustering of processed shallot products can provide guidance on the most suitable types of products to
+develop based on the characteristics of the region and local resources. For industry players, this approach offers strategies to optimize supply chains and reduce distribution costs.
+Meanwhile, for policymakers, this research can be the basis for designing more targeted
+support programs, such as incentives for the development of certain processed products or
+investment in processing infrastructure.
+Academically, this research is expected to open new discussions on the application of
+clustering in the agribusiness sector, especially in the context of processed horticultural
+products. In general, this research will integrate quantitative and qualitative analysis to
+provide a more comprehensive picture of the condition of processed shallot products in
+Brebes Regency, which is emphasized on improving the financial performance of PT SBI as
+the main commodity manager. The results of this research are expected to not only contribute to academic literature, but also provide practical solutions to the challenges faced
+by the shallot industry.
+In an increasingly competitive and connected world, the sustainability of the shallot
+industry can no longer depend on traditional approaches. New innovations and strategies
+are needed that can respond to challenges while capitalizing on opportunities. Research
+on clustering shallot products to improve financial performance is an important first step
+
+https://ejournal.ittelkom-pwt.ac.id/index.php/infotel
+
+DATA -D RIVEN P RODUCT S EGMENTATION FOR S HALLOT C OMMODITIES USING · · ·
+
+493
+
+toward realizing this vision. By bridging the literature gap and providing practical solutions, this research has not only academic relevance but also significant strategic value for
+the development of the agribusiness sector in Indonesia. We strongly believe this research
+
+2
+
+Research Method
+
+This research uses a quantitative approach with an exploratory data mining method
+to analyze shallot or processed shallot products based on distribution channel variables,
+product type, product size, quantity sold, and turnover. This quantitative approach is applied through data analysis using Principal Component Analysis (PCA) for data dimension reduction and K-Means Clustering as a data segmentation method. This analysis aims
+to identify hidden patterns that can be the basis for improving marketing strategies and
+business decision making. This research is descriptive-analytic, where the results of the
+data segmentation will be presented in the form of groups of processed shallot products
+based on similar characteristics to find opportunities for appropriate marketing strategies
+for processed shallot products commodities in Brebes Regency, Central Java.
+
+2.1
+
+Data Collection
+
+The population in this study is shallot and processed products produced and marketed
+by the local producer PT SBI Brebes Regency, Central Java. The sample of this study was
+selected using the purpose sampling method, where the data used includes all types of
+processed shallot products with sales from 2022 - 2024 with a total of 308 data. This number
+is considered representative for conducting PCA-based analysis and K-Means clustering,
+as it is able to capture significant data variations in the sample.
+The data used in this study consist of sales data for shallot products, both fresh and
+processed from PT SBI. The supporting data or variables that will be used for the clustering
+process include:
+1. Type of product (fresh or processed shallots).
+2. Product size (volume or weight of packaging).
+3. Quantity sold per month or per year (number of products sold in units).
+4. Sales turnover (in rupiah currency or according to business records).
+The data were then recapitulated in tabular format using Microsoft Excel software to facilitate the data input process into the analysis tool. The analysis tool used in this research is
+Google Collab, and the programming language used is Python.
+
+2.2
+
+Data Analysis
+
+Data analysis in this study was performed in stages with the PCA and K-Means Clustering methods. The stages of analysis are described as follows.
+2.2.1
+
+Data Preprocessing
+
+Before the analysis is performed, the data is processed through several preprocessing
+stages.
+J URNAL I NFOTEL , VOL . 17, N O . 3, AUGUST 2025, PP. 490–503.
+
+494
+
+W INANTI F.D. et al.
+
+1. Data cleaning Eliminating duplicate data, resolving missing values with average imputation techniques, and checking the consistency of measurement units.
+2. Data Normalization Because the variables have different scales (for example, product
+size in grams, quantity sold in units, and turnover in rupiah), the data are normalized
+using the Min-Max Scaling method to be in the range of 0 to 1. The normalization
+formula can be seen in Eq. (1).
+X′ =
+
+X − Xmin
+Xmax − Xmin
+
+(1)
+
+where, X represents the value to be normalized Xmin represents the minimum value
+of the X variable, and Xmax represents the maximum value of the X variable.
+2.2.2
+
+Principal Component Analysis (PCA)
+
+PCA is used to reduce the dimensionality of data without losing important information
+from the observed variables. PCA is a mathematical method to evaluate the principal components of a dataset that aims to capture data variation in a high-dimensional space [14].
+These principal components are used to reduce the dimensionality of the data while retaining as much information as possible. As explained in the data collection section, there are
+four main variables used in this study, consisting of the type of the final product, the size
+of the product, the sales volume, and the turnover. These variables are then reduced using
+PCA without reducing important information by reducing noise and multicollinearity in
+the data.
+2.2.3
+
+Clustering K-Means
+
+After dimension reduction, the data are analyzed using the K-Means Clustering method
+to divide processed shallot products into several groups (clusters) based on similar characteristics. The advantages of the k-means algorithm compared to other algorithms in clustering methods lie in its simplicity, efficiency, and ability to handle large datasets [15]. Stages
+in K-Means Clustering include:
+1. Determine the optimal number of clusters (K) using the Elbow Method. In this
+method, the inertia value (sum of squared distances within clusters) is calculated
+for various values of K using the formula in Eq. (2). The point at which the decrease
+in inertia starts to slow down (elbow shape) will be selected as the optimal number
+of clusters.
+K=
+
+K X
+X
+
+∥xi − µk ∥2
+
+(2)
+
+k=1 xi ∈Ck
+
+where K represents the number of clusters, Ck represents the dataset in cluster k, xi
+is the data vector i, and µk is the centroid of cluster k.
+2. Running the K-Means algorithm with steps by initializing K centroids randomly.
+This research uses the approach of measuring the distance of objects from the centroid using the Euclidian distance formula in Eq. (3).
+https://ejournal.ittelkom-pwt.ac.id/index.php/infotel
+
+DATA -D RIVEN P RODUCT S EGMENTATION FOR S HALLOT C OMMODITIES USING · · ·
+
+v
+u n
+uX
+d(x, y) = t (xi − yi )2
+
+495
+
+(3)
+
+i=1
+
+3. Update the centroid position based on the average data value in each cluster. This
+process is repeated until the centroid position stabilizes (converges).
+After the clustering process is complete, the results of the analysis are interpreted by
+identifying the characteristics of each cluster based on the principal components (PCs) obtained from PCA. Each cluster is analyzed to understand the distribution of product size,
+sales volume (quantity), product type, and distribution channel. The formed clusters will
+be used as a basis for providing recommendations on marketing strategies or product development for producers and MSMEs.
+
+3
+
+Results
+
+This study aims to categorize the sales data of shallot products and their preparations
+based on the characteristics of turnover, type and variant, and size using the K-Means
+Clustering method combined with Principal Component Analysis (PCA) to reduce the data
+dimensions. Data processing was carried out for a total of 308 sales data of various types of
+products ranging from 2022 to 2024 in PT SBI as an organization that houses shallot farmers
+in one of the villages of Brebes Regency.
+The K-means clustering method begins by determining the number K or the desired
+number of clusters. This research determines that the optimal initial number of K is 3,
+which will then be tested for optimality using the Elbow Method based on minimizing the
+value of the sum of squares within the cluster (WCSS). Furthermore, the k-means clustering
+algorithm is run with the help of Google Collab software, with the programming language
+used being phyton.
+The K-means clustering results show three clusters (cluster 0, cluster 1, and cluster 2)
+formed based on the amount sold in units of weight, the amount sold in units, and the
+turnover obtained from each sale. The results and members of each formed cluster are
+shown in Figure 1. The clustering results show that the members or research data are
+dominated by cluster 0 data. Based on the results of this clustering, the improvement of
+marketing strategies will be focused on cluster 0 members.
+In general, the characteristics of each cluster based on statistical values, such as mean,
+standard deviation, and minimum and maximum values, are shown in Table 1. In general, Table 1. divides the data into three groups with different characteristics, where each
+group has information related to product size (size in grams), number of products sold
+(sold quantity in units), and total turnover.
+Cluster 0 consists of small and low performance products, with 303 members. The
+average product size is 243.7 grams (small size category) and the standard deviation (Std)
+is 349.04, indicating a high variation in size. In cluster 0, the quantity sold is also low with
+an average of 2.9 units (low). Meanwhile, the turnover or income of these products is an
+average of IDR 97,067.7. These results show that cluster 0 consists of products with small
+sizes and low sales. The products in this group generate relatively low turnover, indicating
+that these products have poor market performance.
+J URNAL I NFOTEL , VOL . 17, N O . 3, AUGUST 2025, PP. 490–503.
+
+496
+
+W INANTI F.D. et al.
+
+Figure 1: Distribution of cluster members.
+Table 1: Statistical summary
+
+0
+
+Clusters
+1
+
+2
+
+Size (grams)
+
+count
+mean
+std
+min
+max
+
+303
+243.7
+349.04
+50
+1000
+
+1
+1000
+1000
+1000
+
+4
+537.5
+534.44
+50
+1000
+
+Sold quantity (unit)
+
+count
+mean
+std
+min
+max
+
+303
+2.9
+4.99
+1
+46
+
+1
+269
+269
+269
+
+4
+88.3
+30.14
+47
+116
+
+Turnover
+
+count
+mean
+std
+min
+max
+
+303
+97067.7
+153303.18
+4000
+1085000
+
+1
+5380000
+5380000
+5380000
+
+4
+2196500
+1251050.09
+1410000
+4060000
+
+Cluster 1 can be categorized as a group of large and high-performing products. The
+average size sold in this cluster is 1000 grams with average sales of 269 units, which is the
+highest achievement compared to other clusters. This further impacts the average turnover
+or revenue generated from this type of product is Rp 5,380,000 which is also the highest
+turnover of all clusters formed. In general, cluster 1 contains only one large product with
+a very high number of sales and turnover. The products in this cluster have outstanding
+market performance and potential as superior products.
+https://ejournal.ittelkom-pwt.ac.id/index.php/infotel
+
+DATA -D RIVEN P RODUCT S EGMENTATION FOR S HALLOT C OMMODITIES USING · · ·
+
+497
+
+Cluster 2 is a medium-sized product group with stable performance. The average size
+of the products sold in this group is 537.5 grams, which falls into the medium size category
+with a standard deviation of 534.44 and shows a significant size variance. The average
+number of products sold is 88.3 units and the average turnover is Rp 2,196,500. Cluster
+2 consists of medium-sized products with good sales and turnover. These products show
+stable market performance with potential for further development.
+Furthermore, validation of the number of clusters formed is measured using the Elbow
+method by looking at the Silhouette Score and WCSS values shown in Figure 2.
+
+Figure 2: Elbow method and silhoutte score for optimal K (WCSS).
+The Elbow Method is used to determine the optimal number of clusters by measuring
+Within-Cluster Sum of Squares (WCSS). In Figure 2, the X-axis shows the number of clusters (k), while the Y-axis shows the WCSS value. In Figure 2, there is a significant “bend” or
+a point of the elbow at K = 3. After K = 3, the decrease in the WCSS value becomes slower,
+indicating that the addition of more clusters does not provide a significant reduction in
+internal variation. Thus, K = 3 can be considered the optimal number of clusters.
+The silhouette score is used to evaluate the quality of the clustering by measuring how
+well each data point is in the correct cluster. The silhouette score values range from -1 to
+1, where closer to 1, the better the data cluster. Low values indicate that the data may be
+placed in the wrong cluster. The highest Silhouette Score occurs at K = 3 with a value
+of approximately 0.79. After K = 3, the value of the Silhouette Score tends to decrease
+significantly, indicating that the quality of the clustering decreases as the number of clusters
+increases. These results confirm that K = 3 is the optimal number of clusters.
+Furthermore, cluster visualization is performed using Principal Component Analysis
+(PCA), which is shown in Figure 3. Figure 3. Displays the results of data clustering using
+K-Means visualized in two main components of dimension reduction results using PCA
+(Principal Component Analysis). The X-axis shows PCA Component 1, while the Y-axis
+shows PCA Component 2. The dots in the graph represent data grouped into three clusters,
+J URNAL I NFOTEL , VOL . 17, N O . 3, AUGUST 2025, PP. 490–503.
+
+498
+
+W INANTI F.D. et al.
+
+namely cluster 0 (red), cluster 1 (blue), cluster 2 (green), and the centroids are marked with
+black box symbols.
+
+Figure 3: Cluster visualization using PCA.
+Figure 3 shows that the data is divided into three clusters with fairly clear characteristics. The centroid of Cluster 0 is close to most of the red data, while the centroids of Cluster
+1 and Cluster 2 are relatively further away, reflecting significant differences in characteristics. Cluster 0 (red) shows most of the data concentrated around one area on the left of the
+graph, with a fairly tight distribution. This indicates that cluster 0 has fairly homogeneous
+characteristics and is similar to each other. Cluster 1 (blue) is located away from the other
+clusters, at the top right of the graph. This data has characteristics that differ significantly
+from the other two clusters, indicated by the large distance to the centroid of the other clusters. whereas Cluster 2 (green) is scattered in several areas, especially between Cluster 0
+and Cluster 1. This scattering indicates that cluster 2 has a higher data variation compared
+to cluster 0.
+In order to know the results of clustering in general, the characteristics of each cluster
+formed are analyzed. Table 2 shows the cluster distribution table for the three e-Commerce
+platforms (Shopee, Tiktok, and Tokopedia) that are often used by PT SBI. In general, Cluster
+0 tends to be dominant in Tokopedia and partly on Shopee, with almost no activity on
+Tiktok. Cluster 1 is a group that is exclusively active on Tiktok, with no involvement on
+other platforms. Cluster 2 shows more even engagement across all three platforms, with
+dominance on Shopee.
+Table 3 shows the distribution of shallot products in the three groups. Cluster 0 is dominated by crispy onion and shallot products, indicating a focus on processed shallot products. Cluster 1 exclusively contains fresh shallot with a proportion of 100%, representing
+non-processed products. Cluster 2 is a combination of fresh shallot (50%) and processed
+products such as crispy shallot and shallot paste.
+https://ejournal.ittelkom-pwt.ac.id/index.php/infotel
+
+DATA -D RIVEN P RODUCT S EGMENTATION FOR S HALLOT C OMMODITIES USING · · ·
+
+499
+
+Table 2: Cluster distribution over distribution channel
+Cluster
+0
+1
+2
+
+Shopee
+39,27%
+0,00%
+50,00%
+
+Tiktok
+0,33%
+100,00%
+25,00%
+
+Tokopedia
+60,40%
+0,00%
+25,00%
+
+Table 3: Cluster distribution over product variance
+Cluster
+0
+1
+2
+
+Crispy Shallot
+35,64%
+0,00%
+25,00%
+
+Fried Shallot
+45,21%
+0,00%
+0,00%
+
+Fresh Shallot
+5,61%
+100,00%
+50,00%
+
+Shallot Paste
+13,53%
+0,00%
+25,00%
+
+Furthermore, Table 4 illustrates the distribution of clusters against specific sizes (50, 70,
+80, 100, 200, 250, 500, 1000) in grams. Cluster 0 consists of small to medium sized products,
+with 100 grams dominating. Cluster 1 contains 1000 grams of products only. Cluster 2 has a
+combination of 50, 100, and 1000 grams, with 1000 grams dominating. These results can be
+used for product size segmentation, where Cluster 1 becomes the focus for large products,
+while Cluster 0 can be focused on small and medium size market segments.
+Table 4: Cluster distribution over product size
+Cluster
+0
+1
+2
+
+4
+
+50
+27,06%
+0,00%
+25,00%
+
+70
+6,60%
+0,00%
+0,00%
+
+80
+9,24%
+0,00%
+0,00%
+
+100
+37,62%
+0,00%
+25,00%
+
+200
+0,33%
+0,00%
+0,00%
+
+250
+0,66%
+0,00%
+0,00%
+
+500
+1,32%
+0,00%
+0,00%
+
+1000
+17,16%
+100,00%
+50,00%
+
+Discussion
+
+In general, this research aims to categorize shallot commodity products in Brebes Regency, Central Java. These results will then be used as reference to provide marketing and
+product development strategies to PT SBI as the manager, which is expected to have an
+impact on improving the financial performance of PT SBI and shallot farmers in general.
+The research integrates PCA to reduce the dimension of the data, thus facilitating the
+clustering process using K-Means. The main contribution of this research is the formation of three product groups with different characteristics, which provides the basis for a
+cluster-based marketing strategy for PT SBI, and offers new insights into shallot product
+segmentation, which has received less attention in agribusiness research. This approach
+enables product diversification with a focus on market performance, which is relevant to
+supporting farmers’ income and local industries.
+The results of this study formed three main clusters. Cluster 0 contains most small-sized
+products with low performance (low sales and turnover). Cluster 1 is the leading product
+with large size, very high sales, and the highest turnover. Cluster 2 includes medium-sized
+products with moderate but consistent performance. The clustering results help identify
+superior products (cluster 1) as well as improvement opportunities for products in cluster
+J URNAL I NFOTEL , VOL . 17, N O . 3, AUGUST 2025, PP. 490–503.
+
+500
+
+W INANTI F.D. et al.
+
+0. In addition, products in cluster 2 can be prioritized for a more strategic market development.
+The results of this study are in line with previous studies showing that clustering can
+improve the efficiency of production and distribution in various industrial sectors [16].
+In addition, research by [17, 18] found that cluster-based approaches can identify more
+homogeneous groups of customers or products for more effective marketing strategies.
+This research extends those findings by applying the clustering approach to the processed
+shallot industry, which is still rarely investigated. Clustering allows for optimization of
+product diversification, as shown by [12] in increasing farmers’ income through valueadded products.
+An interesting finding is the dominance of Cluster 0, which consists of products of small
+size and low performance. This suggests that there is an excess of small products in the
+market that have not been matched by effective marketing strategies. The reason could
+be the uncompetitive pricing of small products, lack of promotion, or inadequate market
+access. This finding indicates the need for managerial intervention to improve the distribution and marketing strategies of products in cluster 0.
+Furthermore, this research has several important implications for the management of
+PT SBI. The first is to focus on superior products (Cluster 1). Products with a size of 1000
+grams have the best performance and should be optimized as superior products. Promotion and distribution strategies must be directed to the premium market segment. The
+next strategy is the revitalization of cluster 0. Small-sized products with low performance
+require innovation in packaging, promotion, and distribution channels to reach a wider
+market. The third strategy is the diversification of medium-sized products (cluster 2).
+Medium-sized products with stable performance can be further developed through quality
+improvement and market expansion, for example, on the Shopee and Tokopedia platforms.
+One of the most valuable findings of this study lies in the discovery of different usage patterns of the platform for each product cluster. The results show that small lowperforming products (cluster 0) are more dominant on Tokopedia, premium large-sized
+products (cluster 1) are exclusively marketed through TikTok Shop, and medium-sized
+stable products (Cluster 2) are more balanced across platforms, with a concentration on
+Shopee. This evidence highlights that e-commerce platforms not only act as distribution
+channels but also represent distinct consumer segments with unique preferences and behaviors.
+The implication of this finding is that PT SBI and similar agribusiness organizations
+cannot adopt a one-size-fits-all marketing approach. Instead, they need platform-specific
+strategies that take advantage of the strengths of each platform. For example, TikTok Shop,
+with its interactive and visual content, is more suitable for premium products that require
+storytelling and consumer engagement, such as Cluster 1 products. Shopee, on the other
+hand, is more effective for medium-sized products with aggressive promotional strategies
+(Cluster 2), while Tokopedia provides better integration with daily logistics and digital
+ecosystems, making it relevant for smaller products in Cluster 0. By acknowledging these
+platform-specific differences, agribusiness players can allocate resources more efficiently,
+strengthen their market positioning, and maximize product visibility across channels. In
+addition, this insight opens opportunities for cross-platform strategies, such as using viral
+TikTok content to drive traffic to Shopee for bundled midsize products, or utilizing the
+Tokopedia ecosystem to support last-mile distribution for smaller items. Thus, the recognition of platform heterogeneity contributes not only to academic discussion on product seg-
+
+https://ejournal.ittelkom-pwt.ac.id/index.php/infotel
+
+DATA -D RIVEN P RODUCT S EGMENTATION FOR S HALLOT C OMMODITIES USING · · ·
+
+501
+
+mentation but also to practical managerial strategies for enhancing financial performance
+and farmer welfare.
+
+5
+
+Conclusion
+
+This study uses K-Means clustering and Principal Component Analysis (PCA) methods to cluster shallot products and their preparations at PT. Sinergi Brebes Indonesia (SBI)
+based on size, sales, and turnover. The analysis resulted in three main clusters, namely
+cluster 0 which consists of small-sized products with low performance, cluster 1 which
+contains large superior products, and cluster 2 which consists of medium-sized products
+with stable performance. These findings were then used to generate specific strategies
+for each cluster. In general, the strategies that can be implemented are focusing on superior products (Cluster 1), improving small products (Cluster 0), and developing medium
+products (Cluster 2) to improve PT SBI’s financial performance and farmers’ income. The
+distribution of marketing channels also shows that Cluster 1 is dominant in Tiktok, Cluster
+0 in Tokopedia, and Cluster 2 is evenly distributed in Shopee and Tokopedia, so optimizing
+strategies based on e-Commerce platforms is important. Optimizing strategies based on ecommerce platforms means tailoring marketing and sales to the unique characteristics of
+each platform, leveraging specific strengths such as viral TikTok content, Shopee discount
+promotions, and integration of the Tokopedia ecosystem, supported by data analytics to
+maximize product visibility and sales. In general, the solutions offered focus on nonsingle
+marketing strategies for all platforms by utilizing platform-specific optimization to maximize product visibility, consumer engagement, and turnover.
+The limitations of this study lie in the limited sample size, research time, and consideration of external factors that have not been included in the study. The dataset was limited to
+308 products from a single producer (PT. SBI) during 2022 to 2024, restricting the generalization of the findings. The variables analyzed were also limited to the type, size, quantity
+sold and turnover of the product, without considering other influential factors such as production costs, logistics, consumer behavior, or external dynamics such as seasonality and
+policy interventions. Furthermore, the methodological approach was restricted to PCA
+and K-Means without comparison to alternative clustering techniques. Future studies are
+encouraged to expand the dataset, include additional variables and external factors, and
+explore different clustering algorithms to produce more robust and generalizable insights.
+
+References
+[1] Saptana, E. Gunawan, A. D. Perwita, S. G. Sukmaya, V. Darwis, E. Ariningsih,
+and Ashari, “The competitiveness analysis of shallot in indonesia: A policy
+analysis matrix,” Plos one, vol. 16, no. 9, p. e0256832, 2021. [Online]. Available:
+https://doi.org/10.1371/journal.pone.0256832
+[2] BPS-Statistics Indonesia. (2024) Red onion trademark of brebes regency. Accessed:
+Dec. 15, 2024. [Online]. Available: https://brebeskab.bps.go.id/id/news/2024/07/15/
+686/bawang-merah-trademark-kabupaten-brebes-.html
+[3] L. F. Prastiwi, L. A. Qodri, N. A. Yunikawati, and R. D. Bintara, “The effect
+of population growth and production on shallot prices in east java province in
+J URNAL I NFOTEL , VOL . 17, N O . 3, AUGUST 2025, PP. 490–503.
+
+502
+
+W INANTI F.D. et al.
+
+2014–2022,” in Board Diversity and Corporate Governance. Springer, 2024, pp. 483–491.
+[Online]. Available: https://doi.org/10.1007/978-3-031-53877-3 37
+[4] G. A. Sopha, A. E. Marpaung, N. Gunadi, D. Priadi, I. P. Lestari, Y. Haryati, I. Cartika,
+A. W. Shodiq, S. S. Tan, and W. Adiyoga, “Shallot cultural practices in indonesia,”
+in International Scientific Conference Fundamental and Applied Scientific Research in the
+Development of Agriculture in the Far East. Springer, 2023, pp. 379–388. [Online].
+Available: https://doi.org/10.1007/978-3-031-37978-9 37
+[5] E. M. Olson, K. M. Olson, A. J. Czaplewski, and T. M. Key, “Business strategy and the
+management of digital marketing,” Business horizons, vol. 64, no. 2, pp. 285–293, 2021.
+[Online]. Available: https://doi.org/10.1016/j.bushor.2020.12.004
+[6] C. Salvioni, R. Henke, and F. Vanni, “The impact of non-agricultural diversification
+on financial performance: Evidence from family farms in italy,” Sustainability, vol. 12,
+no. 2, p. 486, 2020. [Online]. Available: https://doi.org/10.3390/su12020486
+[7] A. E. Stratton, H. Wittman, and J. Blesh, “Diversification supports farm income and
+improved working conditions during agroecological transitions in southern brazil,”
+Agronomy for Sustainable Development, vol. 41, no. 3, p. 35, 2021. [Online]. Available:
+https://doi.org/10.1007/s13593-021-00688-x
+[8] M. Tsiouni, C. Konstantinidis, S. Aggelopoulos, and S. Mamalis, “A cluster analysis
+study based on financial indicators, as a competitiveness strategy of the brewery
+industry in greece,” in Value chain dynamics in a biodiverse environment: Advances in
+biodiversity, sustainability, and agri-food supply chain development. Springer, 2024, pp.
+129–137. [Online]. Available: https://doi.org/10.1007/978-3-031-49845-9 7
+[9] N. Savchuk, “Assessment of cluster textile entrepreneurship efficiency,” Management,
+no. 1, pp. 62–75, 2019. [Online]. Available: https://doi.org/10.30857/2415-3206.2019.1.
+5
+[10] R. M. Prabhu, G. Hema, S. Chepure, and M. N. Guptha, “Logistics optimization
+in supply chain management using clustering algorithms,” Scalable Computing:
+Practice and Experience, vol. 21, no. 1, pp. 107–114, 2020. [Online]. Available:
+https://doi.org/10.12694/scpe.v21i1.1628
+[11] S. Casado, M. Laguna, J. Pacheco, and J. C. Puche, “Grouping products for the
+optimization of production processes: A case in the steel manufacturing industry,”
+European Journal of Operational Research, vol. 286, no. 1, pp. 190–202, 2020. [Online].
+Available: https://doi.org/10.1016/j.ejor.2020.03.010
+[12] L. R. Taghi, G. N. Zarrin et al., “Customers grouping using data mining techniques
+in the food distribution industry (a case study),” SRPH JOURNAL OF APPLIED
+MANAGEMENT AND AGILE ORGANISATION, vol. 3, no. 1, pp. 1–8, 2021. [Online].
+Available: https://sid.ir/paper/402260/en
+[13] M. S. Bowman and D. Zilberman, “Economic factors affecting diversified
+farming systems,” Ecology and society, vol. 18, no. 1, 2013. [Online]. Available:
+https://www.jstor.org/stable/26269286
+https://ejournal.ittelkom-pwt.ac.id/index.php/infotel
+
+DATA -D RIVEN P RODUCT S EGMENTATION FOR S HALLOT C OMMODITIES USING · · ·
+
+503
+
+[14] E. Bisong, “Principal component analysis (pca),” in Building Machine Learning
+and Deep Learning Models on Google Cloud Platform: A Comprehensive Guide for
+Beginners. Springer, 2019, pp. 319–324. [Online]. Available: https://doi.org/10.1007/
+978-1-4842-4470-8 26
+[15] K. P. Sinaga and M.-S. Yang, “Unsupervised k-means clustering algorithm,” IEEE
+Access, vol. 8, pp. 80 716–80 727, 2020. [Online]. Available: https://ieeexplore.ieee.org/
+abstract/document/9072123
+[16] T.-C. Chen, F. J. Ibrahim Alazzawi, D. Mavaluru, T. Mahmudiono, Y. Enina,
+S. Chupradit, A. Al Ayub Ahmed, M. H. Syed, A. m. Ismael, and B. Miethlich,
+“Application of data mining methods in grouping agricultural product customers,”
+Mathematical Problems in Engineering, vol. 2022, no. 1, p. 3942374, 2022. [Online].
+Available: https://doi.org/10.1155/2022/3942374
+[17] P. Tantiwattanakul and A. Kengpol, “Analysis of customer clustering for make-toorder manufacturing company,” in 2023 Research, Invention, and Innovation Congress:
+Innovative Electricals and Electronics (RI2C), 2023, pp. 1–7. [Online]. Available:
+https://ieeexplore.ieee.org/abstract/document/10356034
+[18] B. N. Yulisasih, H. Herman, and S. Sunardi, “K-means clustering method for customer
+segmentation based on potential purchases,” Jurnal ELTIKOM: Jurnal Teknik Elektro,
+Teknologi Informasi dan Komputer, vol. 8, no. 1, pp. 83–90, 2024. [Online]. Available:
+https://doi.org/10.31961/eltikom.v8i1.1137
+
+J URNAL I NFOTEL , VOL . 17, N O . 3, AUGUST 2025, PP. 490–503.
+
+

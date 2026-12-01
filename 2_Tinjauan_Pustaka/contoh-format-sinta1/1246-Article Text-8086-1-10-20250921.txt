@@ -1,0 +1,671 @@
+J URNAL I NFOTEL
+VOL . 17, N O . 3, AUGUST 2025, PP. 537–549.
+
+DOI :10.20895/ INFOTEL . V 17 I 3.1246
+
+R ESEARCH A RTICLE
+
+Particle Size Detection of Palm Kernel Cake
+from Sieving Based on Images Using
+Convolutional Neural Network
+Puput Irfansyah1,* , Aris Y Purwanto2 , Sony Hartono Wijaya3 , and
+Nahrowi4
+1,3
+
+2
+
+Dept. of Computer Science, IPB University, 16680, Indonesia
+Dept. of Mechanical and Biosystems Engineering, IPB University, 16680, Indonesia
+4
+Dept. Animal Nutrition and Feed Technology, IPB University, 16680, Indonesia
+4
+Center for Tropical Animal Studies (CENTRAS), IPB University, 16680, Indonesia
+*Corresponding email: arispurwanto@apps.ipb.ac.id
+Received: October 02, 2024; Revised: May 05, 2025; Accepted: August 18, 2025.
+
+Abstract: Palm kernel cake (PKC), a by-product of the palm oil industry, is widely used in
+animal feed due to its economic value. Its utilization reduces the reliance on costly conventional feed ingredients, reducing production expenses and improving livestock efficiency.
+However, contamination with palm kernel shells remains a key challenge, as it reduces
+quality and nutritional value. Identifying PKC particle sizes and addressing inconsistencies
+caused by contamination is complex, requiring advanced computational solutions. This
+study focuses on classifying the PKC particle sizes -fine, medium, and coarse - using image
+processing combined with machine learning. A sieve shaker is applied to separate particles by size distribution, and a classification model is developed with Convolutional Neural Networks (CNN) under a transfer learning framework, which is effective for limited
+datasets. Six CNN architectures, MobileNet, Xception, InceptionV3, ResNet-152, VGG16,
+and NasNetMobile, are tested in four-layer configurations to identify the optimal setup.
+The results show that the proposed approach can classify PKC particle sizes with high accuracy. Among the models tested, MobileNet provides the best performance, achieving
+0.99 accuracy and 0.98 F1 score in the second variation experiment. These findings present
+a practical and cost-effective method for assessing the quality of PKC, supporting scalable
+applications in feed production. This approach not only improves the accuracy of the evaluation, but also contributes to efficiency and sustainability in the livestock industry.
+Keywords: Convolutional Neural Network (CNN), Machine Learning, Particle size detection, Palm Kernel Cake
+
+© Jurnal Infotel
+
+ISSN: 2085-3688; e-ISSN: 2460-0997
+
+538
+
+1
+
+I RFANSYAH et al.
+
+Introduction
+
+Palm Kernel Cake (PKC), a byproduct of the palm oil industry, has considerable economic
+importance, particularly as a component in animal feed [1]. PKC is rich in nutrients such
+as protein and fat [2]. Its abundant availability makes it a potential economical alternative
+feed ingredient [3]. Using PKC as animal feed can reduce the dependence on more expensive conventional feed materials, potentially reducing production costs and increasing
+efficiency in the livestock industry.
+Despite its many benefits, PKC faces a significant issue: shell contamination. Palm
+shells mixed into PKC can diminish the product’s quality and nutritional value of the product [3]. The particle size of the PKC shells is generally coarse, which affects their nutritional
+value and suitability for animal feed. Larger particles may increase the calcium content
+in eggshells when used as a dietary supplement, but could also affect the feeding intake
+depending on their proportion in the diet [3]. Therefore, methods are needed to identify
+and reduce shell contaminants in PKC. One solution that can be implemented is a physical
+treatment to separate the shells from the palm kernel cake [4]. PKC is shown in Figure 1.
+
+Figure 1: Palm Kernel Cake
+In addition to the contamination problem, the particle size of PKC also plays an essential
+role in its use as animal feed [1]. The correct particle size affects the digestion and absorption of nutrients in livestock. Therefore, detecting and classifying the PKC particle sizes is
+essential. The particle sizes of PKC are fine, medium and coarse [5]. Detecting and classifying these particle sizes will help quickly indicate the quality and efficient use of PKC
+in animal feed. Fine particles are recommended for poultry and medium for ruminants,
+while coarse particles are not recommended unless they are further grinding to improve
+suitability. Relevant research related to PKC quality identification has used a Near Infrared
+(NIR) approach to calibrate the chemical quality of PKC [6]. However, this approach is still
+limited to general quality aspects and has not explicitly addressed particle size detection.
+In this context, machine learning technology, particularly Convolutional Neural Networks
+(CNN), offers excellent potential for detecting and classifying PKC particle sizes based on
+images [7, 8]. CNN has proven to be effective in object recognition [9] and image classification [10]. Accurate detection of PKC particle sizes is crucial to ensure the quality of the
+resulting animal feed.
+This study aims to implement a CNN model to detect and classify PKC particle sizes
+based on images. This technology is expected to identify and classify the PKC particle sizes
+as fine, medium, and coarse. This approach can significantly contribute to simplifying the
+identification of roughness levels of PKC as an economical and sustainable alternative inhttps://ejournal.ittelkom-pwt.ac.id/index.php/infotel
+
+PARTICLE S IZE D ETECTION OF PALM K ERNEL C AKE · · ·
+
+539
+
+gredient for animal feed. With this research, we hope to pave the way and provide practical
+and efficient solutions to the challenges faced by the palm oil and livestock industries.
+Additionally, our contribution is to develop a PKC quality detection model using CNN
+by testing different layer configurations to enhance model performance and achieve an
+optimal configuration. We also optimize the training process to improve model stability
+and convergence. Parameter adjustments are made to find the best performing settings. So
+far, this study is the first to apply multiple CNN architectures with layered configuration
+comparison to classify the particle size of PKC based solely on visual image data, without
+chemical or spectral analysis. This study offers an inexpensive and scalable solution for
+monitoring feed quality.
+
+2
+
+Research Method
+
+Figure 2: Research workflow.
+The PKC particle size detection method is conducted using PKC images. The image
+data from these particles are then processed using machine learning algorithms to estimate
+the particle size. There are four stages in the research methodology: the data collection
+stage, the preprocessing stage, the modeling stage, and the evaluation stage, as shown in
+Figure 2. The workflow, illustrated in Figure 2, begins with the collected data that undergo
+preprocessing. Then, in the modeling stage, we use several CNN algorithm architectures
+which are compared to find the maximum accuracy value in the evaluation stage.
+
+2.1
+
+Data Collection
+
+The PKC used in this research was obtained from several factories. The PKC samples were
+shaken using a sieve shaker with mesh sizes ranging from 4, 8, 16, 30, 50, to 100 and placed
+in containers [5]. The sieve shaker used comes from the Bogor Agricultural University
+(IPB) Feed Industry Lab, as shown in Figure 3. The device utilizes vibrations that facilitate
+the material to pass through the sieve. In addition to leveling the surface of the screened
+material, vibrations also direct the unscreened material. The PKC samples processed with
+the shaker were photographed using a smartphone camera in a white box with additional
+lighting.
+Figure 4 shows several PKC samples that have been shaken using a sieve shaker with
+mesh sizes ranging from 4, 8, 16, 30, 50, to 100. According to [5], Mesh 4 has a hole size of
+approximately 4.76 mm. It is used to separate more extensive materials. Mesh 8 has a hole
+size of about 2.36 mm. This sieve is used for medium-sized materials. Mesh 16 has a hole
+size of approximately 1.19 mm. It is suitable for separating finer particles. Mesh 30 has a
+hole size of around 0.595 mm. It is used for smaller particles. Mesh 50 has a hole size of
+J URNAL I NFOTEL , VOL . 17, N O . 3, AUGUST 2025, PP. 537–549.
+
+540
+
+I RFANSYAH et al.
+
+Figure 3: Sieve shaker.
+about 0.297 mm. This sieve captures relatively fine particles. Mesh 100 has a hole size of
+approximately 0.149 mm. It is used to separate excellent particles.
+
+Figure 4: PKC sample after the shaker.
+
+2.2
+
+Preprocessing
+
+At this stage, the captured images are classified as fine, medium, and coarse [3]. Mesh sizes
+4 to 16 indicate the coarse category, mesh size 30 means medium category, and mesh sizes
+80 to 100 indicate the fine category [4]. The cropping and resizing images are used to adjust
+the images for training and testing datasets or when performing image classification [11,
+12]. Cropping images helps reduce noise and improve image quality [13]. Resizing changes
+all images to a consistent size, making them more accessible for the model to process [14].
+The images were then sliced and resized to 224×224 pixels.
+
+2.3
+
+Augmentation
+
+During the object classification training phase, CNN requires a large amount of data. Therefore, augmentation techniques are used to expand the existing dataset to improve accuracy.
+https://ejournal.ittelkom-pwt.ac.id/index.php/infotel
+
+PARTICLE S IZE D ETECTION OF PALM K ERNEL C AKE · · ·
+
+541
+
+In this study, augmentation was performed using techniques such as horizontal flip, vertical flip [15,16], rotation by 90º, rotation by -90º, rotation by 180º, and zoom range of 0.2 [17].
+
+2.4
+
+Modelling
+
+The training process was conducted using a dataset of 3,640 images distributed in three
+distinct classes. Of these images, 80% were used for training and 20% for validation. This
+study used six architectures and compared them to identify the model with the best performance. The architectures used were MobileNet, Xception, InceptionV3, ResNet-152,
+VGG16, and NasNetMobile. As an initial step in our research and to improve the efficiency
+of developing the PKC detection model using pre-trained models on large datasets [18, 19],
+these architectures offer advantages such as computational efficiency [20], feature extraction capabilities [21–24] and have undergone extensive feature learning [25]. These reasons
+make the chosen architectures suitable for testing new data more optimally, with the expectation of improving the accuracy of image classification with limited resources [24, 26].
+The parameters of the trained models can be seen in Table 1 Several variations of the layers
+used are detailed in Table 2.
+Table 1: Model training parameters
+Parameters
+
+Type
+
+Number of Epochs
+Batch Size
+Optimizer
+Lost Function
+Matrics
+
+10
+32
+Adam
+Categorical, cross-entropy
+Accuracy
+
+As shown in Table 1, the training process used specific parameters, including the optimizer and the size of the batch. Furthermore, Table 2 outlines the different layer configurations tested in this study.
+
+2.5
+
+Evaluation
+
+The proposed model must be evaluated to determine its reliability in classifying the sizes
+of PKC particles. In this study, the evaluated metrics calculated are accuracy, precision,
+recall, and F1 Score, as shown by the formulas in Eqs. (1), (2), (3), and (4) [27–29].
+Accuracy =
+
+TP + TN
+TP + TN + FP + FN
+
+(1)
+
+TP
+TP + FP
+
+(2)
+
+TP
+TP + FN
+
+(3)
+
+Precision × Recall
+Precision + Recall
+
+(4)
+
+Precision =
+Recall =
+F1 Score = 2 ×
+
+J URNAL I NFOTEL , VOL . 17, N O . 3, AUGUST 2025, PP. 537–549.
+
+542
+
+I RFANSYAH et al.
+
+Table 2: Layer variation
+Variation
+
+Layers
+
+1
+
+1. Flatten
+2. Dense (256)
+3. Dropout (0.5)
+4. Dense(3)
+
+2
+
+1. GlobalAveragePooling2D
+2. Dense (256)
+3. Dropout (0.5)
+4. Dense(3)
+
+3
+
+1. Maxpooling2D (2x2)
+2. Flatten
+3. Dense (256)
+4. Dropout (0.5)
+5. Dense (3)
+
+4
+
+1. Maxpooling2D (2x2)
+2. Maxpooling2D (2x2)
+3. Flatten
+4. Dense (256)
+5. Dropout (0.5)
+6. Dense (3)
+
+True Positive (TP) refers to the count of actual palm kernel cake images that are accurately extracted. True Negative (TN) represents the number of actual palm kernel cake
+images that are incorrectly classified. False Positive (FP) denotes the number of incorrect
+palm kernel cake images mistakenly identified as correct. The false negative (FN) indicates
+the number of incorrect palm kernel cake images that are inaccurately classified.
+
+3
+
+Result
+
+The testing was carried out by comparing several CNN architectures. The test results for
+each layer variation of each architecture are explained in this section. Table 3 shows the
+performance comparison for six architectures with four-layer variations. Figure 5 displays
+the performance comparison for each architecture, highlighting the best layer variation.
+In layer variation 1, Xception achieved the best accuracy in all metrics, with a value of
+0.96 and the best precision. However, it performed poorly in the recall, although it still
+outperformed InceptionV3, ResNet-152, and NasNetMobile in the recall for variation 1.
+Similarly, the F1 Score for Xception was lower than that of VGG16 and Xception. The
+lowest accuracy was obtained by the NasNetMobile architecture, with a value of 0.91. The
+results are summarized in Table 3.
+In the second variation, MobileNet achieved the best values in all metrics: 0.99 for accuracy, 0.99 for precision, 0.97 for recall, and 0.98 for the F1 Score. Xception obtained the
+worst accuracy performance with a value of 0.94, and the lowest precision was recorded
+by InceptionV3 and ResNet-152, with a value of 0.95. Compared to variation 1, all metrics
+https://ejournal.ittelkom-pwt.ac.id/index.php/infotel
+
+PARTICLE S IZE D ETECTION OF PALM K ERNEL C AKE · · ·
+
+543
+
+Table 3: Transfer learning architecture performance
+Architecture
+
+Variation
+
+Accuracy
+
+Precision
+
+Recall
+
+F1 Score
+
+Mobilenet
+
+1
+2
+3
+4
+
+0.95
+0.99
+0.98
+0.96
+
+0.96
+0.99
+0.97
+0.96
+
+0.84
+0.97
+0.95
+0.91
+
+0.88
+0.98
+0.96
+0.93
+
+Xception
+
+1
+2
+3
+4
+
+0.96
+0.94
+0.93
+0.94
+
+0.96
+0.96
+0.94
+0.94
+
+0.90
+0.90
+0.84
+0.84
+
+0.92
+0.92
+0.87
+0.87
+
+Inceptionv3
+
+1
+2
+3
+4
+
+0.92
+0.95
+0.94
+0.92
+
+0.94
+0.95
+0.93
+0.92
+
+0.82
+0.92
+0.87
+0.87
+
+0.85
+0.94
+0.89
+0.89
+
+Resnet-152
+
+1
+2
+3
+4
+
+0.92
+0.96
+0.94
+0.93
+
+0.92
+0.95
+0.92
+0.92
+
+0.82
+0.91
+0.84
+0.84
+
+0.85
+0.92
+0.86
+0.87
+
+VGG16
+
+1
+2
+3
+4
+
+0.95
+0.97
+0.95
+0.95
+
+0.96
+0.97
+0.94
+0.95
+
+0.91
+0.91
+0.89
+0.90
+
+0.93
+0.93
+0.91
+0.92
+
+NasnetMobile
+
+1
+2
+3
+4
+
+0.91
+0.94
+0.95
+0.93
+
+0.90
+0.94
+0.93
+0.95
+
+0.82
+0.89
+0.90
+0.82
+
+0.84
+0.91
+0.91
+0.85
+
+improved in variation 2, except for Xception, which experienced a decrease in accuracy by
+0.2.
+
+Figure 5: Performance comparison across CNN architectures.
+MobileNet still has the best values for accuracy, precision, recall, and F1 Score in the
+third variation, just as in variation 2. Xception remains the lowest performer. In variation
+3, there is a general decrease in values across all metrics compared to variation 2, although
+there is an improvement compared to variation 1. The only exception is NasNet, which
+J URNAL I NFOTEL , VOL . 17, N O . 3, AUGUST 2025, PP. 537–549.
+
+544
+
+I RFANSYAH et al.
+
+shows a slight increase in performance in variation three compared to variation 2. In variation 4, MobileNet, InceptionV3, ResNet-152, and NasNetMobile experienced a decrease in
+performance. However, MobileNet still achieved the best scores among the architectures
+in variation 4. The results of variation 4 were worse than those of variations 2 and 3, except
+for Xception, but better compared to variation 1, except for Xception.
+From the confusion matrix shown in Figure 6, MobileNet maintains the highest accuracy with minimal misclassification, establishing itself as the best architecture. In contrast,
+Xception demonstrates the weakest performance, with a high error ratio, particularly in
+class 2. This aligns with its lower precision, recall, and F1 Score than other models. For
+NasNet, the improved accuracy in variation three is primarily attributed to a better classification of class 0, although the misclassification in class 2 persists. Meanwhile, ResNet-152
+and InceptionV3 show a decrease in variation 4, with increased prediction errors that reduce overall performance.
+
+Figure 6: Confusion matrix representation of classification results.
+In general, the confusion matrix highlights the classification effectiveness of each architecture, reaffirming MobileNet as the most robust model.
+
+4
+
+Discussion
+
+Figure 7 presents a graphical representation of accuracy trends in various architectures,
+highlighting their peak performance levels and comparative effectiveness.
+The MobileNet model, specifically its second variation, exhibits high and stable accuracy across both training and validation datasets. The validation accuracy marginally exceeds the training accuracy, suggesting effective generalization and minimal overfitting.
+These findings align with previous research, such as that of [30], which underscores MobileNet’s efficiency and robustness in various image classification tasks, particularly in
+https://ejournal.ittelkom-pwt.ac.id/index.php/infotel
+
+PARTICLE S IZE D ETECTION OF PALM K ERNEL C AKE · · ·
+
+545
+
+Figure 7: Comparative analysis of CNN architectures: trends in accuracy and loss.
+
+resource-constrained environments. However, its capability in handling fine-grained particle size classification within agricultural applications, such as PKC particle detection, remains inadequately explored, signifying a potential research gap in optimizing MobileNet
+for precision feed quality monitoring.
+Similarly, the Xception architecture demonstrates promising performance, with validation accuracy consistently exceeding training accuracy throughout the model’s training
+process. These results align with previous findings from [21], highlighting the strong generalization capacity of Xception’s depthwise separable convolutions. Existing studies have
+yet to thoroughly investigate the application of Xception in detecting agricultural feed particle size. This necessitates further research to assess its performance across diverse hyperparameter settings, including variations in epoch count or batch sizes. The InceptionV3
+model shows steady performance improvement, accompanied by minor fluctuations in
+validation accuracy. The research by [31] acknowledges the strength of the Inception architecture in processing high-resolution image data, but its potential for PKC particle size classification remains underexplored. Future investigations could further explore the effects of
+improved image resolution and refined preprocessing techniques to improve classification
+accuracy.
+In contrast, ResNet152 exhibits signs of overfitting, as the validation accuracy initially
+appears strong but subsequently declines after multiple training epochs. [32]previously
+highlighted ResNet’s capability to manage deep network architectures effectively. However, the observed overfitting raises concerns about the generalizability of the model when
+applied to complex data sets such as PKC particles. Mitigation strategies, including early
+stopping mechanisms and regularization techniques, warrant further exploration to enhance ResNet’s robustness in this domain.
+J URNAL I NFOTEL , VOL . 17, N O . 3, AUGUST 2025, PP. 537–549.
+
+546
+
+I RFANSYAH et al.
+
+The NasNetMobile architecture presents challenges due to fluctuations in validation
+accuracy, a trend consistent with findings from [24]. These findings report that, despite
+the high computational efficiency of NASNet, substantial fine-tuning is required to achieve
+stability. These fluctuations suggest the need for advanced optimization strategies, particularly within real-time agricultural feed monitoring systems, where model consistency and
+processing efficiency are critical.
+In general, while experimental results validate the effectiveness of deep learning approaches in the classification of PKC particle size, the review of the literature underscores
+an existing research gap regarding the specific application of these architectures to agricultural datasets. Future studies should fine-tune these models to accommodate the unique
+characteristics of PKC while exploring complementary approaches such as transfer learning or hybrid architectures to maximize the performance of agricultural feed quality assessment.
+CNN is an advanced method for the classification and detection of the coarse, medium,
+and fine features of PKC particles. At the same time, NIR is more suitable for analyzing
+the chemical composition, such as crude protein, fiber, ash, and fat content. With respect to
+performance and accuracy, CNN exceeds NIR in recognizing particle size patterns, while
+NIR is more effective in analyzing their chemical content. Although previous studies relied
+on NIR for chemical prediction, CNN offers distinct advantages in visual identification,
+which NIR cannot achieve.
+
+5
+
+Conclusion
+
+Based on the results and discussion, the MobileNet architecture with the second variation
+is the most suitable for detecting PKC particle sizes from images. This method shows great
+potential for practical applications, such as monitoring feed quality. Furthermore, this research opens opportunities for further development. Given the shell contamination issues
+associated with PKC, future experiments should focus on detecting shell contaminants.
+Optimizing the training process by addressing computation time will be crucial to balancing model accuracy and computational efficiency. The model offers a low-cost solution
+that requires only a camera once it is deployed, and it operates quickly on site to distinguish PKC coarseness levels. However, its limitation lies in its visual-based approach, as it
+cannot assess proximate quality. Additionally, the model requires fine-tuning when used
+under different lighting conditions, presenting an opportunity for further development in
+future studies. Future work could integrate multimodal data, combine image analysis and
+proximate features, and deploy trained models for live field assessment devices.
+
+References
+[1] M. N. Azizi, T. C. Loh, H. L. Foo, and E. L. Teik Chung, “Is palm kernel cake a suitable
+alternative feed ingredient for poultry?,” Animals, vol. 11, no. 2, p. 338, 2021.
+[2] A. A.-A. Koranteng, K. A. Gbogbo, B. Adjei-Mensah, T. Bouassi, R. K. Agbehadzi, and
+K. Tona, “Influence of palm kernel cake on the growth performance, gut health and
+hematochemical indices of slow-growing broilers,” Journal of Applied Animal Research,
+vol. 51, no. 1, pp. 554–563, 2023.
+https://ejournal.ittelkom-pwt.ac.id/index.php/infotel
+
+PARTICLE S IZE D ETECTION OF PALM K ERNEL C AKE · · ·
+
+547
+
+[3] H. Saw, J. Janaun, S. Kumaresan, and C. M. Chu, “Characterization of the physical
+properties of palm kernel cake,” International Journal of Food Properties, vol. 15, no. 3,
+pp. 536–548, 2012.
+[4] A. Nafisah, A. A. Nahrowi, and M. Ridla, “Nutrient content and physical characteristics linkage of palm kernel meal and coconut meal after wet separation using molecular weight approac,” Jambura Journal of Animal Science, vol. 5, no. 1, pp. 1–8, 2022.
+[5] Nahrowi, N. Saidah, A. Jayanegara, and A. Sofyan, “Physicochemical properties of
+palm kernel cake processed by combination of screening and blowing technology,” in
+AIP Conference Proceedings, vol. 2957, p. 060068, AIP Publishing LLC, 2024.
+[6] A. Norlindawati, S. Shariff, A. Aswanimiyuni, A. Noormah Miw, B. Sabariah, R. Omar,
+A. Samijah, and J. Sufi, “Comparison of proximate analysis and near infrared reflectance technology for analyzing the quality of palm kernel cake,”
+[7] M. Alruwaili and W. Gouda, “Automated breast cancer detection models based on
+transfer learning,” Sensors, vol. 22, no. 3, p. 876, 2022.
+[8] A. Maftukhah, A. Fadlil, and S. Sunardi, “Butterfly image classification using convolution neural network with alexnet architecture,” JURNAL INFOTEL, vol. 16, no. 1,
+pp. 82–95, 2024.
+[9] M. D. Renanti, A. Buono, K. Priandana, and S. H. Wijaya, “Evaluating noiserobustness of convolutional and recurrent neural networks for baby cry recognition.,”
+International Journal of Advanced Computer Science & Applications, vol. 15, no. 6, 2024.
+[10] M.-L. Chiang, C.-A. Wu, J.-K. Feng, C.-Y. Fang, and S.-W. Chen, “Food calorie and nutrition analysis system based on mask r-cnn,” in 2019 IEEE 5th International Conference
+on Computer and Communications (ICCC), pp. 1721–1728, IEEE, 2019.
+[11] S. Zhang, S. Zhang, C. Zhang, X. Wang, and Y. Shi, “Cucumber leaf disease identification with global pooling dilated convolutional neural network,” Computers and
+Electronics in Agriculture, vol. 162, pp. 422–430, 2019.
+[12] M. Melinda, H. Aqif, J. Junidar, M. Oktiana, N. B. Basir, A. Afdhal, and Z. Zainal,
+“Image segmentation performance using deeplabv3+ with resnet-50 on autism facial
+classification,” JURNAL INFOTEL, vol. 16, no. 2, pp. 441–456, 2024.
+[13] D. Iyanar et al., “Cnn based nutrient extraction from food images,” in 2020 Fourth
+International Conference on I-SMAC (IoT in Social, Mobile, Analytics and Cloud)(I-SMAC),
+pp. 398–402, IEEE, 2020.
+[14] S. A. Hassim and J. H. Chuah, “Lettuce classification using convolutional neural network,” Food Res., vol. 4, pp. 118–123, Dec. 2020.
+[15] A. Jahanbakhshi, Y. Abbaspour-Gilandeh, K. Heidarbeigi, and M. Momeny, “A novel
+method based on machine vision system and deep learning to detect fraud in turmeric
+powder,” Computers in Biology and Medicine, vol. 136, p. 104728, 2021.
+[16] X. Wang, K. Wang, and S. Lian, “A survey on face data augmentation,” arXiv preprint
+arXiv:1904.11685, 2019.
+J URNAL I NFOTEL , VOL . 17, N O . 3, AUGUST 2025, PP. 537–549.
+
+548
+
+I RFANSYAH et al.
+
+[17] A. Jahanbakhshi, Y. Abbaspour-Gilandeh, K. Heidarbeigi, and M. Momeny, “Detection of fraud in ginger powder using an automatic sorting system based on image
+processing technique and deep learning,” Computers in biology and medicine, vol. 136,
+p. 104764, 2021.
+[18] N. Karthikeyan, “Review of deep transfer learning models for image classification,”
+Int. J. Recent Contrib. Eng. Sci. IT (iJES), vol. 10, no. 01, pp. 17–28, 2022.
+[19] S. Tammina et al., “Transfer learning using vgg-16 with deep convolutional neural network for classifying images,” International Journal of Scientific and Research Publications
+(IJSRP), vol. 9, no. 10, pp. 143–150, 2019.
+[20] A. G. Howard, M. Zhu, B. Chen, D. Kalenichenko, W. Wang, T. Weyand, M. Andreetto,
+and H. Adam, “Mobilenets: Efficient convolutional neural networks for mobile vision
+applications,” arXiv preprint arXiv:1704.04861, 2017.
+[21] F. Chollet, “Xception: Deep learning with depthwise separable convolutions,” in Proceedings of the IEEE conference on computer vision and pattern recognition, pp. 1251–1258,
+2017.
+[22] C. Szegedy, V. Vanhoucke, S. Ioffe, J. Shlens, and Z. Wojna, “Rethinking the inception architecture for computer vision,” in Proceedings of the IEEE conference on computer
+vision and pattern recognition, pp. 2818–2826, 2016.
+[23] P. McAllister, H. Zheng, R. Bond, and A. Moorhead, “Combining deep residual neural network features with supervised machine learning algorithms to classify diverse
+food image datasets,” Computers in biology and medicine, vol. 95, pp. 217–233, 2018.
+[24] B. Zoph, V. Vasudevan, J. Shlens, and Q. V. Le, “Learning transferable architectures for
+scalable image recognition,” in Proceedings of the IEEE conference on computer vision and
+pattern recognition, pp. 8697–8710, 2018.
+[25] K. Simonyan and A. Zisserman, “Very deep convolutional networks for large-scale
+image recognition,” arXiv preprint arXiv:1409.1556, 2014.
+[26] M. Tahir, A. A. Jakfar, D. B. Elnursa, and R. M. Resnanda, “Performance evaluation
+of pre-trained convolutional neural network and transfer learning for classification of
+spices and herbal medicines in madura,” in 2023 International Conference of Computer
+Science and Information Technology (ICOSNIKOM), pp. 1–6, IEEE, 2023.
+[27] M. Ameliasari, A. G. Putrada, and R. R. Pahlevi, “An evaluation of svm in hand gesture detection using imu-based smartwatches for smart lighting control,” Jurnal Infotel,
+vol. 13, no. 2, pp. 47–53, 2021.
+[28] S. E. Roshan and S. Asadi, “Improvement of bagging performance for classification
+of imbalanced datasets using evolutionary multi-objective optimization,” Engineering
+Applications of Artificial Intelligence, vol. 87, p. 103319, 2020.
+[29] S. Shahinfar, D. Page, J. Guenther, V. Cabrera, P. Fricke, and K. Weigel, “Prediction
+of insemination outcomes in holstein dairy cattle using alternative machine learning
+algorithms,” Journal of dairy science, vol. 97, no. 2, pp. 731–742, 2014.
+https://ejournal.ittelkom-pwt.ac.id/index.php/infotel
+
+PARTICLE S IZE D ETECTION OF PALM K ERNEL C AKE · · ·
+
+549
+
+[30] A. Michele, V. Colin, and D. D. Santika, “Mobilenet convolutional neural networks
+and support vector machines for palmprint recognition,” Procedia Computer Science,
+vol. 157, pp. 110–117, 2019.
+[31] Z. Tan, Y. Hu, D. Luo, M. Hu, and K. Liu, “The clothing image classification algorithm
+based on the improved xception model,” International Journal of Computational Science
+and Engineering, vol. 23, no. 3, pp. 214–223, 2020.
+[32] C. Lin, L. Li, W. Luo, K. C. Wang, and J. Guo, “Transfer learning based traffic sign
+recognition using inception-v3 model,” Periodica Polytechnica Transportation Engineering, vol. 47, no. 3, pp. 242–250, 2019.
+
+J URNAL I NFOTEL , VOL . 17, N O . 3, AUGUST 2025, PP. 537–549.
+
+

@@ -1,0 +1,61 @@
+{
+  "n_d3": 450,
+  "n_d1": 450,
+  "kruskal_H": 17.22826725359576,
+  "kruskal_p": 0.0001815220131940853,
+  "posthoc": [
+    {
+      "pair": "Acute vs Transitional",
+      "U": 16550.0,
+      "p": 0.1905464755136621,
+      "significant_bonferroni": false,
+      "cohens_d": -0.015791654586791992
+    },
+    {
+      "pair": "Acute vs Residual",
+      "U": 10295.0,
+      "p": 0.00012035479434715935,
+      "significant_bonferroni": true,
+      "cohens_d": 0.2285681664943695
+    },
+    {
+      "pair": "Transitional vs Residual",
+      "U": 11632.0,
+      "p": 0.0006976174586819872,
+      "significant_bonferroni": true,
+      "cohens_d": 0.25550007820129395
+    }
+  ],
+  "spearman_all": {
+    "n": 450,
+    "rho": 0.014268253879155668,
+    "p": 0.762767253817389
+  },
+  "spearman_200": {
+    "n": 200,
+    "rho": 0.01976225146713237,
+    "p": 0.7811998434106037
+  },
+  "lowhigh_entropy": {
+    "median_entropy": 3.495516677999002,
+    "low_mean": 0.9662609100341797,
+    "low_std": 0.08257480710744858,
+    "high_mean": 0.9672885537147522,
+    "high_std": 0.0788419097661972,
+    "mw_p": 0.6860872416343409,
+    "cohens_d": 0.012729398906230927
+  },
+  "boundary": {
+    "threshold": 3.2397037838953153,
+    "boundary_n": 113,
+    "boundary_mean": 0.9721550941467285,
+    "boundary_std": 0.06989811360836029,
+    "core_n": 337,
+    "core_mean": 0.9649707078933716,
+    "core_std": 0.08397500216960907,
+    "mw_U": 19196.0,
+    "mw_p_one_sided": 0.5518744518389505,
+    "mw_p_two_sided": 0.8969124284041979,
+    "cohens_d": 0.09299231320619583
+  }
+}
