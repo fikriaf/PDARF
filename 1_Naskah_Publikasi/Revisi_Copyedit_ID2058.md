@@ -15,7 +15,7 @@ Hanya 25 komentar copyeditor di `Naskah49_ID2058_Copyedit.docx`. Tiap butir: kut
 | 8 | fitur global ≠ lesi | FIX |
 | 9 | label operasional, standardisasi, seed | FIX |
 | 10 | JSD: campuran + normalisasi | FIX |
-| 11 | n = 1 | FIX (abstrak) |
+| 11 | n = 1 | FIX (Diskusi) |
 | 12 | Mean P(COVID) ≠ maks softmax | FIX |
 | 13 | % reduksi ECE | OK |
 | 14 | temperature fit di eval set | FIX |
@@ -38,9 +38,6 @@ Hanya 25 komentar copyeditor di `Naskah49_ID2058_Copyedit.docx`. Tiap butir: kut
 
 **Revisi — sisipkan setelah kalimat itu:**
 > Throughout this article, severity refers to a radiomic proxy ordering derived from global texture features, not to a clinically validated disease severity grade.
-
-**Revisi — abstrak, ganti kalimat penutup:**
-> The framework supports integrated assessment of distribution shift, robustness, calibration, and proxy severity, while explainability validation remains preliminary.
 
 ---
 
@@ -147,12 +144,12 @@ Hanya 25 komentar copyeditor di `Naskah49_ID2058_Copyedit.docx`. Tiap butir: kut
 
 ## 11 — n = 1
 
-**Kutipan (abstrak):** "...while explainability validation remains preliminary."
+**Kutipan (Diskusi):** "An averaged consensus map that underperformed Grad-CAM was likewise not claimed as a contribution."
 
-**Revisi:**
-> Explainability was assessed as a single-case protocol demonstration (n = 1) that exposed attribution failures; it supports no inference about architecture ranking, population-level explanation quality, or clinical validity.
+**Revisi — sisipkan setelahnya:**
+> All XAI results are therefore a single-case protocol demonstration (n = 1); they support no inference about architecture ranking, population-level explanation quality, or clinical validity.
 
-Diskusi dan Kesimpulan sudah menyebut n = 1 — tidak perlu diubah.
+Kesimpulan sudah menyebut "single-case XAI demonstration" — tidak perlu diubah.
 
 ---
 
